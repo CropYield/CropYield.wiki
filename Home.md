@@ -7,7 +7,7 @@ Welcome to the CropYield wiki!
      Yield Calculator ===> HeadInputFragment.java ===> fragment_head_input.xaml
      Plan Trip ===> PlanTripFragment.java ===> fragment_plan_trip.xaml
 
-### HeadInputFragment.java ===>frahment_head_input.xaml
+### HeadInputFragment.java ===>fragment_head_input.xaml
      Buttons:
          Next Button ===> ConfirmFragment.java ===> fragment_confirm.xaml
 
