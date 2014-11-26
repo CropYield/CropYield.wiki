@@ -7,7 +7,7 @@ Welcome to the CropYield wiki!
              Plan Trip ===> PlanTripFragment.java ===> fragment_plan_trip.xaml
 
 ### HeadInputFragment.java ===>frahment_head_input.xaml
-    Buttons: Next Button ===> ConfirmFragment.java ===>
+    Buttons: Next Button ===> ConfirmFragment.java ===> fragment_confirm.xaml
 
 ### PlanTripFramgent.java ===> fragment_plan_trip.xaml
     Buttons: Save Button ===> This should save the information given to the database
