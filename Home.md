@@ -1,15 +1,15 @@
 Welcome to the CropYield wiki!
 
-PlaceholderFragment class ===> fragment_main.xaml
+### PlaceholderFragment class ===> fragment_main.xaml
     "Home Page" This is where the two main buttons are. To navigate to either the process of calculating, or the         process of planning a trip.
 
-    Buttons: Yield Calculator ===> InputFragment.java ===> fragment_head_input.xaml
+    **Buttons**: Yield Calculator ===> InputFragment.java ===> fragment_head_input.xaml
              Plan Trip ===> PlanTripFragment.java ===> fragment_plan_trip.xaml
 
-InputFragment.java ===>frahment_head_input.xaml
+### InputFragment.java ===>frahment_head_input.xaml
     Buttons: Next Button ===> 
 
-PlanTripFramgent.java ===> fragment_plan_trip.xaml
+### PlanTripFramgent.java ===> fragment_plan_trip.xaml
     Buttons: Save Button ===> This should save the information given to the database
     **This still needs to be implemented**
 
