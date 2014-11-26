@@ -10,7 +10,7 @@ Welcome to the CropYield wiki!
     Buttons: Next Button ===> ConfirmFragment.java ===> fragment_confirm.xaml
 
 ### ConfirmFragment.java ===> fragment_confirm.xaml
-**Hayden, please note this Section needs to be changed depending on what you all your Picture Fragment **
+**Hayden, please note this Section needs to be changed depending on what you all your Picture Fragment**
 
 ### PlanTripFramgent.java ===> fragment_plan_trip.xaml
     Buttons: Save Button ===> This should save the information given to the database
