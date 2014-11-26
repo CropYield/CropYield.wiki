@@ -11,5 +11,5 @@ Welcome to the CropYield wiki!
 
 ### PlanTripFramgent.java ===> fragment_plan_trip.xaml
     Buttons: Save Button ===> This should save the information given to the database
-**This still needs to be implemented Note: 58 - 60**
+**This still needs to be implemented Note: Lines 58 - 60**
 
