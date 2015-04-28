@@ -1,0 +1,1 @@
+CustomAdaptor.java creates a listview of weather data with the weather data obtained from AerisWeather and the icons obtained from http://icons8.com/android-icons/ 
