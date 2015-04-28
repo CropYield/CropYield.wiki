@@ -1,30 +1,12 @@
-Welcome to the CropYield wiki!
+## Welcome to SorghumYield 
 
-### PlaceholderFragment class ===> fragment_main.xaml
-"Home Page" This is where the two main buttons are. To navigate to either the process of calculating, or the process of planning a trip.
+SorghumYield is an Android application built by Brent Thibodeaux, Hayden Kinney, and Chris Piggott using research done by Dr. Ignacio Ciampitti and his team at the Kansas State University-Department of Agronomy.
 
-    Buttons:
-     Yield Calculator ===> HeadInputFragment.java ===> fragment_head_input.xaml
-     Plan Trip ===> PlanTripFragment.java ===> fragment_plan_trip.xaml
+### What does it do?
 
-### HeadInputFragment.java ===>fragment_head_input.xaml
-     Buttons:
-         Next Button ===> ConfirmFragment.java ===> fragment_confirm.xaml
+SorghumYield is a set of tools made to assist farmers with predicting their gross yield of sorghum measured in bushels per acre. 
 
-### ConfirmFragment.java ===> fragment_confirm.xaml
-**Hayden, please note this Section needs to be changed depending on what you all your Picture Fragment**
+### How it works?
 
-    Buttons:
-         Yes: This will navigate to the Picture view Hayden is making. Line 56
-         No: This will open up the web view with how to download the application.
-
-### PlanTripFramgent.java ===> fragment_plan_trip.xaml
-    Buttons: 
-         Save Button ===> This should save the information given to the database
-**This still needs to be implemented Note: Lines 58 - 60**
-
-
-### Thanks Giving
-
-http://android-graphview.org/
+SorghumYield asks the user for a small amount of information about their field and then requires the user to either take or upload pictures to the application. Once the images have been selected, the application will run a color analysis on the images. The information taken from the images is then plugged into a set of equations developed using years of research to calculate the potential yield of the field.
 
